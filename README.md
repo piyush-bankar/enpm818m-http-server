@@ -6,6 +6,13 @@ ENPM818M course project. A dependency-free HTTP/1.1 server serves static files w
 The server is **344 lines of C**. The WSL test suite runs **38 checks**.
 <!-- metrics:end -->
 
+## Video and repository
+
+| Item | Address |
+| --- | --- |
+| Video presentation (17 minutes) | https://youtu.be/Z1_gsTqb4IY |
+| Source code repository | https://github.com/piyush-bankar/enpm818m-http-server |
+
 ## Build and test in WSL
 
 ```bash
@@ -33,10 +40,9 @@ The server binds to every IPv4 interface. In WSL 2, use `localhost` from Windows
 | `www/` | The small web site the server serves. |
 | `capture/http_server_demo.pcapng` | The Wireshark capture of one complete request. |
 | `Report.pdf` | The written report: requirements, design, tests, results. |
-| `REQUIREMENTS.md` | The five requirements and how each one is demonstrated. |
+| `Requirements.pdf`, `REQUIREMENTS.md` | The five requirements and how each one is demonstrated. |
 | `DEMO_CHECKLIST.md` | The commands of the demo, to run it by hand. |
 
-The video is handed in separately, as a link.
 
 ## Wireshark evidence
 
